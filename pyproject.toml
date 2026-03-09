@@ -1,0 +1,19 @@
+[project]
+name = "fantasy-basketball-analyzer"
+version = "0.1.0"
+description = "NBA data scraper and fantasy basketball draft assistant"
+requires-python = ">=3.11"
+
+dependencies = [
+    "nba_api",
+    "pandas",
+    "numpy",
+    "requests",
+    "jupyter",
+    "ipykernel",
+    "rich",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["ipython"]
